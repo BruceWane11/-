@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-dark-base: #f5f5f7;
+  --color-dark-card: #ffffff;
+  --color-dark-surface: #f2f2f4;
+  --color-dark-border: #d2d2d7;
+  --color-dark-hover: #eaeaed;
+  --color-dark-muted: #6e6e73;
+  --color-dark-text: #1d1d1f;
+  --color-dark-secondary: #3a3a3c;
+  --color-dark-amber: #ff9f0a;
+  --color-dark-amber-hover: #f08700;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  line-height: 1.45;
+  background:
+    radial-gradient(1100px 720px at 18% -10%, rgba(255, 159, 10, 0.12), transparent 62%),
+    radial-gradient(900px 620px at 82% -5%, rgba(0, 122, 255, 0.10), transparent 60%),
+    radial-gradient(820px 640px at 50% 120%, rgba(255, 45, 85, 0.06), transparent 58%),
+    #f5f5f7;
+  color: #1d1d1f;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+
+#root {
+  max-width: 100%;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(255, 159, 10, 0.22);
+}
+
+:focus-visible {
+  outline: 2px solid rgba(255, 159, 10, 0.45);
+  outline-offset: 3px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 10px rgba(245, 158, 11, 0.3); }
+  50%      { box-shadow: 0 0 25px rgba(245, 158, 11, 0.6); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.24s ease-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.4s ease-out;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.3s ease-out;
+}
+
+/* Progress gradient */
+.progress-gradient {
+  background: linear-gradient(90deg, #f59e0b, #fbbf24, #f59e0b);
+}
+
+/* Card flip */
+.card-flip {
+  perspective: 1000px;
+}
+
+.card-flip-inner {
+  transition: transform 0.5s ease;
+  transform-style: preserve-3d;
+}
+
+.card-flip-inner.flipped {
+  transform: rotateY(180deg);
+}
+
+.card-flip-front,
+.card-flip-back {
+  backface-visibility: hidden;
+}
+
+.card-flip-back {
+  transform: rotateY(180deg);
+}
+
+/* Step indicator active */
+.step-active {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.03);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.16);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.26);
+}

@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(curl -sL \"https://raw.githubusercontent.com/kajweb/dict/master/CET4_1.json\" -o \"C:/Users/ASUS/Desktop/taidy_words/temp_cet4_kajweb_1.json\")",
+      "Bash(curl -sL \"https://raw.githubusercontent.com/kajweb/dict/master/CET4_2.json\" -o \"C:/Users/ASUS/Desktop/taidy_words/temp_cet4_kajweb_2.json\")",
+      "Bash(curl -sL \"https://raw.githubusercontent.com/kajweb/dict/master/CET4_3.json\" -o \"C:/Users/ASUS/Desktop/taidy_words/temp_cet4_kajweb_3.json\")",
+      "Bash(node -e ' *)",
+      "Bash(node *)"
+    ]
+  }
+}
